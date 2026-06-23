@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="cocoon-bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#7bd5ff" />
+      <stop offset="48%" stop-color="#4ea4ff" />
+      <stop offset="100%" stop-color="#8b6ce2" />
+    </linearGradient>
+    <linearGradient id="cocoon-core" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f3fbff" />
+      <stop offset="100%" stop-color="#d7ebff" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="72" fill="#101722" />
+  <rect x="18" y="18" width="220" height="220" rx="62" fill="url(#cocoon-bg)" />
+  <path
+    d="M72 82c0-14.359 11.641-26 26-26h57c14.359 0 26 11.641 26 26v30c0 14.359-11.641 26-26 26h-20.968L98 182V138h0c-14.359 0-26-11.641-26-26V82Z"
+    fill="url(#cocoon-core)"
+  />
+  <path
+    d="M114 119c0-12.703 10.297-23 23-23h29c12.703 0 23 10.297 23 23v20c0 12.703-10.297 23-23 23h-15.384L136 203v-41h1c-12.703 0-23-10.297-23-23v-20Z"
+    fill="#142131"
+    opacity="0.94"
+  />
+  <circle cx="115" cy="107" r="9" fill="#3f81d6" />
+  <circle cx="142" cy="107" r="9" fill="#3f81d6" />
+  <circle cx="149" cy="133" r="8" fill="#cfe3fb" />
+  <circle cx="173" cy="133" r="8" fill="#cfe3fb" />
+</svg>

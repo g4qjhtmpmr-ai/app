@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Cocoon</string>
+    <string name="title_activity_main">Cocoon</string>
+    <string name="package_name">com.cocoon.family</string>
+    <string name="custom_url_scheme">com.cocoon.family</string>
+    <string name="default_notification_channel_id">cocoon-calls</string>
+</resources>
